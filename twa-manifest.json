@@ -1,6 +1,6 @@
 {
   "packageId": "ir.kiaashkan.lectureflow",
-  "host": "lf.kiaashkan.workers.dev",
+  "host": "lflow.kiaa.loc.cc",
   "name": "LectureFlow",
   "launcherName": "LectureFlow",
   "display": "standalone",
@@ -13,18 +13,18 @@
   "backgroundColor": "#FAF8F4",
   "enableNotifications": true,
   "startUrl": "/",
-  "iconUrl": "https://lf.kiaashkan.workers.dev/icon-512.png",
-  "maskableIconUrl": "https://lf.kiaashkan.workers.dev/icon-maskable-512.png",
+  "iconUrl": "https://lflow.kiaa.loc.cc/icon-512.png",
+  "maskableIconUrl": "https://lflow.kiaa.loc.cc/icon-maskable-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "/home/hatch/workspace/lectureflow-keys/release.keystore",
     "alias": "lectureflow"
   },
-  "appVersionName": "1.0.6",
-  "appVersionCode": 7,
+  "appVersionName": "1.0.7",
+  "appVersionCode": 8,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://lf.kiaashkan.workers.dev/manifest.webmanifest",
+  "webManifestUrl": "https://lflow.kiaa.loc.cc/manifest.webmanifest",
   "fallbackType": "customtabs",
   "features": {},
   "alphaDependencies": {
@@ -33,7 +33,7 @@
   "enableSiteSettingsShortcut": true,
   "isChromeOSOnly": false,
   "isMetaQuest": false,
-  "fullScopeUrl": "https://lf.kiaashkan.workers.dev/",
+  "fullScopeUrl": "https://lflow.kiaa.loc.cc/",
   "minSdkVersion": 21,
   "orientation": "portrait",
   "fingerprints": [],
@@ -43,5 +43,5 @@
   "fileHandlers": [],
   "launchHandlerClientMode": "",
   "displayOverride": [],
-  "appVersion": "1.0.6"
+  "appVersion": "1.0.7"
 }

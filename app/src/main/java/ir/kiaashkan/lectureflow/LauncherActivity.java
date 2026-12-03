@@ -28,7 +28,7 @@ import androidx.browser.customtabs.CustomTabsIntent;
 public class LauncherActivity
         extends com.google.androidbrowserhelper.trusted.LauncherActivity {
 
-    private static final String LAUNCH_URL = "https://lf.kiaashkan.workers.dev/";
+    private static final String LAUNCH_URL = "https://lflow.kiaa.loc.cc/";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

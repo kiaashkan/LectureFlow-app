@@ -54,10 +54,10 @@ with open(os.path.join(RES, 'values', 'generated.xml'), 'w') as fh:
 <resources>
     <string name="appName">LectureFlow</string>
     <string name="launcherName">LectureFlow</string>
-    <string name="launchUrl">https://lf.kiaashkan.workers.dev/</string>
-    <string name="webManifestUrl">https://lf.kiaashkan.workers.dev/manifest.webmanifest</string>
-    <string name="fullScopeUrl">https://lf.kiaashkan.workers.dev/</string>
-    <string name="hostName">lf.kiaashkan.workers.dev</string>
+    <string name="launchUrl">https://lflow.kiaa.loc.cc/</string>
+    <string name="webManifestUrl">https://lflow.kiaa.loc.cc/manifest.webmanifest</string>
+    <string name="fullScopeUrl">https://lflow.kiaa.loc.cc/</string>
+    <string name="hostName">lflow.kiaa.loc.cc</string>
     <color name="colorPrimary">#FAF8F4</color>
     <color name="colorPrimaryDark">#100E0C</color>
     <color name="navigationColor">#FAF8F4</color>
@@ -218,7 +218,7 @@ base_apk = os.path.join(WORK, 'base.apk')
 cmd = [os.path.join(BT, 'aapt2'), 'link', '-o', base_apk, '-I', AJAR,
        '--manifest', merged, '--java', gen_dir, '--output-text-symbols', symbols,
        '--auto-add-overlay', '--min-sdk-version', '21', '--target-sdk-version', '36',
-       '--version-code', '7', '--version-name', '1.0.6']
+       '--version-code', '8', '--version-name', '1.0.7']
 for fl in flats:
     cmd += ['-R', fl]
 run(cmd)
@@ -359,7 +359,7 @@ run([os.path.join(BT, 'zipalign'), '-f', '-p', '4', unsigned, aligned])
 pw = open(PWFILE).read().strip()
 signpass = os.path.join(WORK, 'signpass.txt')
 open(signpass, 'w').write(pw + '\n' + pw + '\n')
-final = os.path.join(ROOT, 'LectureFlow-v1.0.6.apk')
+final = os.path.join(ROOT, 'LectureFlow-v1.0.7.apk')
 run([os.path.join(BT, 'apksigner'), 'sign', '--ks', KS,
      '--ks-pass', f'file:{signpass}', '--key-pass', f'file:{signpass}',
      '--ks-key-alias', 'lectureflow', '--out', final, aligned])

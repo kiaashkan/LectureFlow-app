@@ -2,20 +2,20 @@
 
 English | [فارسی](README-FA.md)
 
-The Android app for [LectureFlow](https://lf.kiaashkan.workers.dev/), built as a
+The Android app for [LectureFlow](https://lflow.kiaa.loc.cc/), built as a
 **Trusted Web Activity (TWA)**: a thin, official Google shell around the
 LectureFlow web app (PWA). The app contains no duplicated site logic — it opens
 the live website full-screen, so **every site update is instantly the app
 update**. One codebase, one deploy.
 
 - Package: `ir.kiaashkan.lectureflow`
-- Version: 1.0.6 (versionCode 7)
+- Version: 1.0.7 (versionCode 8)
 - Min Android: 5.0 (API 21)
 - Generated with [Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap)
   from the site's web app manifest; configuration lives in `twa-manifest.json`.
 - Download: the signed APK is attached to each
   [GitHub Release](https://github.com/kiaashkan/LectureFlow-app/releases)
-  (latest: v1.0.6). The launch splash follows the system light/dark mode.
+  (latest: v1.0.7). The launch splash follows the system light/dark mode.
 
 ## Full-screen requirement (Digital Asset Links)
 

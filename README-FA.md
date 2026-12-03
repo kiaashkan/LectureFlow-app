@@ -2,20 +2,20 @@
 
 [English](README.md) | فارسی
 
-اپ اندروید [LectureFlow](https://lf.kiaashkan.workers.dev/) که به‌صورت
+اپ اندروید [LectureFlow](https://lflow.kiaa.loc.cc/) که به‌صورت
 **Trusted Web Activity (TWA)** ساخته شده: یک پوسته‌ی رسمی و سبک گوگل دور
 وب‌اپ LectureFlow (PWA). اپ هیچ منطق تکراری از سایت ندارد — سایت زنده را
 تمام‌صفحه باز می‌کند، پس **هر به‌روزرسانی سایت فوراً به‌روزرسانی اپ است**.
 یک کدبیس، یک دیپلوی.
 
 - پکیج: `ir.kiaashkan.lectureflow`
-- نسخه: 1.0.6 (versionCode 7)
+- نسخه: 1.0.7 (versionCode 8)
 - حداقل اندروید: 5.0 (API 21)
 - ساخته‌شده با [Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap)
   از روی مانیفست وب‌اپ سایت؛ تنظیمات در `twa-manifest.json` است.
 - دانلود: فایل APK امضاشده ضمیمه‌ی هر
   [ریلیز گیت‌هاب](https://github.com/kiaashkan/LectureFlow-app/releases)
-  است (آخرین: v1.0.6). صفحه‌ی شروع اپ از حالت روشن/تیره‌ی سیستم پیروی می‌کند.
+  است (آخرین: v1.0.7). صفحه‌ی شروع اپ از حالت روشن/تیره‌ی سیستم پیروی می‌کند.
 
 ## پیش‌نیاز تمام‌صفحه (Digital Asset Links)
 
