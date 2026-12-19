@@ -74,3 +74,14 @@ repo files (see `.gitignore`).
 The old LectureFlow app was signed with a different key, so Android will
 refuse to install this one over it. Uninstall the old app first, then install
 this APK.
+
+## ❤️ Support LectureFlow
+
+LectureFlow is free. If it helps you and you'd like to support its development, you can donate here:
+
+- **Coin:** GRAM
+- **Network:** TON — please send **only GRAM on the TON network** to this address. Sending a different coin, or using a different network, will lose the funds.
+
+```
+UQB6Wphj-CHN1kSwU5fzgMUval6SdJljEhX-52q5qP-yKbTg
+```
